@@ -12,7 +12,7 @@ const CFG={
   products:[
     {id:'p250',name:"Mma Pitjeng's Chilli 250ml",price:100,ws:79,img:'assets/img/poster-250.jpg',desc:'Homemade with fresh garden ingredients. The everyday bottle.'},
     {id:'p500',name:"Mma Pitjeng's Chilli 500ml",price:180,img:'assets/img/poster-500.jpg',desc:'The big bottle for big families and big braais.'},
-    {id:'pbold',name:'Bold 125ml',price:null,img:'assets/img/bold-125.jpg',fit:'ct',tag:'Christmas Edition',desc:'Original hot blend. Small batch.'},
-    {id:'pfear',name:'Fearless 125ml',price:null,img:'assets/img/fearless-125.jpg',fit:'ct',tag:'Christmas Edition',desc:'Habanero blend. Small batch.'}
+    {id:'pbold',name:'Bold 125ml',price:65,img:'assets/img/125ml.jpeg',fit:'ct',tag:'Christmas Edition',desc:'Original hot blend. Small batch.'},
+    {id:'pfear',name:'Fearless 125ml',price:65,img:'assets/img/fearless-125.jpg',fit:'ct',tag:'Christmas Edition',desc:'Habanero blend. Small batch.'}
   ]
 };
